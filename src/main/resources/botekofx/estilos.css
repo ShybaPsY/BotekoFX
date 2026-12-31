@@ -1,0 +1,75 @@
+/* azul de azulejo, amarelo de cerveja */
+.root {
+    -azulejo: #0b3f70;
+    -azulejo-claro: #1f6fb5;
+    -cerveja: #ffc22e;
+    -fundo: #e3ebf2;
+    -tinta: #10202e;
+    -tinta-fraca: #4d6073;
+    -erro: #b0211f;
+    -color-accent-emphasis: -azulejo;
+    -color-accent-fg: -azulejo;
+    -color-accent-muted: #8db4d6;
+    -color-accent-subtle: #dbe8f3;
+    -fx-font-family: "Lato";
+    -fx-font-size: 15px;
+    -fx-background-color: -fundo;
+}
+
+.topo { -fx-background-color: -azulejo; -fx-padding: 12 22 12 22; }
+.marca { -fx-font-family: "Alfa Slab One"; -fx-font-size: 28px; -fx-text-fill: -cerveja; }
+.menu {
+    -fx-background-color: transparent; -fx-text-fill: white; -fx-font-size: 16px; -fx-padding: 9 18 9 18;
+    -fx-background-radius: 20; -fx-border-width: 0; -fx-background-insets: 0;
+}
+.menu:hover { -fx-background-color: -azulejo-claro; }
+.menu:selected { -fx-background-color: -cerveja; -fx-text-fill: -tinta; -fx-font-weight: bold; }
+.menu:focus-visible { -fx-border-color: white; -fx-border-width: 2; -fx-border-radius: 20; -fx-padding: 7 16 7 16; }
+
+.tela { -fx-padding: 20 22 22 22; }
+.cabeca { -fx-padding: 0 0 14 0; }
+.titulo { -fx-font-family: "Alfa Slab One"; -fx-font-size: 30px; -fx-text-fill: -azulejo; }
+.subtitulo { -fx-font-family: "Alfa Slab One"; -fx-font-size: 19px; -fx-text-fill: -tinta; }
+.total { -fx-font-family: "Alfa Slab One"; -fx-font-size: 34px; -fx-text-fill: -azulejo; }
+.numero { -fx-font-family: "Alfa Slab One"; -fx-font-size: 28px; -fx-text-fill: -azulejo; }
+.numero-grande { -fx-font-family: "Alfa Slab One"; -fx-font-size: 46px; -fx-text-fill: -azulejo; }
+.folha { -fx-background-color: white; -fx-background-radius: 6; -fx-padding: 16; }
+.meio { -fx-padding: 0 18 0 18; }
+.primeira { -fx-background-insets: 0 16 0 0; -fx-padding: 16 32 16 16; }
+.rolagem, .rolagem > .viewport { -fx-background-color: transparent; }
+.forte { -fx-font-weight: bold; }
+.fraco { -fx-text-fill: -tinta-fraca; -fx-font-size: 13px; }
+.erro { -fx-text-fill: -erro; }
+
+.comanda { -fx-background-color: white; -fx-background-radius: 6; -fx-background-insets: 0; -fx-border-color: transparent; -fx-border-width: 3; -fx-border-radius: 6; -fx-padding: 8 10 8 10; -fx-alignment: center-left; }
+.comanda .label { -fx-text-fill: -tinta; }
+.comanda .numero { -fx-text-fill: -azulejo; }
+.comanda:hover { -fx-border-color: #a9c6de; }
+.comanda:selected { -fx-background-color: -cerveja; -fx-border-color: -cerveja; }
+.comanda:selected .fraco { -fx-text-fill: -tinta; }
+.comanda:focus-visible { -fx-border-color: -azulejo-claro; }
+
+.categoria { -fx-background-color: transparent; -fx-background-insets: 0; -fx-background-radius: 16; -fx-border-color: -azulejo; -fx-border-radius: 16; -fx-border-width: 1.5; -fx-text-fill: -azulejo; -fx-padding: 5 14 5 14; }
+.categoria:hover { -fx-background-color: #cfdfec; }
+.categoria:selected { -fx-background-color: -azulejo; -fx-text-fill: white; }
+
+.produto { -fx-background-color: white; -fx-background-insets: 0; -fx-background-radius: 6; -fx-border-color: transparent; -fx-border-width: 2; -fx-border-radius: 6; -fx-pref-height: 92; -fx-padding: 10; -fx-alignment: top-left; }
+.produto .label { -fx-text-fill: -tinta; }
+.produto:hover, .produto:focus-visible { -fx-border-color: -azulejo-claro; }
+.produto:pressed { -fx-background-color: -cerveja; }
+
+.button.principal { -fx-background-color: -cerveja; -fx-text-fill: -tinta; -fx-font-weight: bold; -fx-border-width: 0; -fx-background-insets: 0; }
+.button.principal:hover { -fx-background-color: #ffd05c; }
+.button.principal:focus-visible { -fx-border-color: -azulejo; -fx-border-width: 2; -fx-border-radius: 4; }
+.quantidade { -fx-font-weight: bold; -fx-min-width: 32; -fx-min-height: 32; -fx-padding: 0; -fx-background-color: #dbe8f3; -fx-text-fill: -azulejo; -fx-border-width: 0; }
+.quantidade:hover { -fx-background-color: -azulejo; -fx-text-fill: white; }
+
+.combo-box { -fx-min-height: 38; }
+
+.list-view { -fx-border-width: 0; -fx-background-insets: 0; -fx-padding: 0; }
+.list-cell { -fx-padding: 6 2 6 2; -fx-background-color: white; -fx-border-color: transparent transparent #e1e9f0 transparent; -fx-border-width: 0 0 1 0; }
+.list-cell:empty { -fx-border-color: transparent; }
+.list-cell:filled:selected { -fx-background-color: #dbe8f3; }
+.list-cell:filled:selected .label { -fx-text-fill: -tinta; }
+.combo-box-popup .list-cell { -fx-border-width: 0; -fx-padding: 6 10 6 10; }
+.combo-box > .list-cell, .combo-box > .list-cell:filled:selected, .combo-box > .list-cell:filled:hover { -fx-background-color: transparent; -fx-border-width: 0; -fx-padding: 0 10 0 10; }

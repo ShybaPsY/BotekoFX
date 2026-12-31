@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import botekofx.Azulejo?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.control.Tooltip?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="botekofx.PrincipalController">
+    <fx:define><ToggleGroup fx:id="menu"/></fx:define>
+    <top>
+        <VBox>
+            <HBox styleClass="topo" spacing="6" alignment="CENTER_LEFT">
+                <Label text="BotekoFX" styleClass="marca"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <ToggleButton fx:id="btComandas" text="Comandas" onAction="#onMenu" toggleGroup="$menu" styleClass="menu"><tooltip><Tooltip text="F2"/></tooltip></ToggleButton>
+                <ToggleButton fx:id="btCaixa" text="Caixa" onAction="#onMenu" toggleGroup="$menu" styleClass="menu"><tooltip><Tooltip text="F3"/></tooltip></ToggleButton>
+                <ToggleButton fx:id="btProdutos" text="Cardápio" onAction="#onMenu" toggleGroup="$menu" styleClass="menu"><tooltip><Tooltip text="F4"/></tooltip></ToggleButton>
+                <ToggleButton fx:id="btCadastros" text="Cadastros" onAction="#onMenu" toggleGroup="$menu" styleClass="menu"><tooltip><Tooltip text="F5"/></tooltip></ToggleButton>
+            </HBox>
+            <Azulejo/>
+        </VBox>
+    </top>
+    <center><StackPane fx:id="centro"/></center>
+</BorderPane>

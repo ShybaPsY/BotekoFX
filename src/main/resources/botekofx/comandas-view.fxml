@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="botekofx.ComandasController" styleClass="tela">
+    <left>
+        <VBox spacing="10" minWidth="310" prefWidth="310">
+            <HBox spacing="6">
+                <TextField fx:id="tfNumero" prefWidth="62" minWidth="62" accessibleText="Número da comanda" onAction="#onAbrir"/>
+                <TextField fx:id="tfDescricao" promptText="Mesa ou nome" HBox.hgrow="ALWAYS" onAction="#onAbrir"/>
+                <Button text="Abrir" onAction="#onAbrir" styleClass="principal" minWidth="-Infinity"/>
+            </HBox>
+            <Label fx:id="lbErro" styleClass="erro" wrapText="true"/>
+            <ScrollPane fitToWidth="true" hbarPolicy="NEVER" styleClass="rolagem" VBox.vgrow="ALWAYS">
+                <VBox fx:id="abertas" spacing="8"/>
+            </ScrollPane>
+        </VBox>
+    </left>
+    <center>
+        <VBox spacing="12" styleClass="meio">
+            <TextField fx:id="tfBusca" promptText="Procurar no cardápio"/>
+            <FlowPane fx:id="categorias" hgap="6" vgap="6"/>
+            <ScrollPane fitToWidth="true" hbarPolicy="NEVER" styleClass="rolagem" VBox.vgrow="ALWAYS">
+                <FlowPane fx:id="cardapio" hgap="10" vgap="10"/>
+            </ScrollPane>
+        </VBox>
+    </center>
+    <right>
+        <VBox fx:id="painel" spacing="10" minWidth="360" prefWidth="360" styleClass="folha">
+            <HBox spacing="12" alignment="CENTER_LEFT">
+                <Label fx:id="lbNumero" styleClass="numero-grande" minWidth="-Infinity"/>
+                <Label fx:id="lbDescricao" styleClass="forte" wrapText="true" HBox.hgrow="ALWAYS"/>
+            </HBox>
+            <ListView fx:id="lvItens" VBox.vgrow="ALWAYS"/>
+            <HBox spacing="8" alignment="CENTER_LEFT">
+                <CheckBox fx:id="ckServico" text="10% do garçom"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label text="Dividir por" labelFor="$spPessoas"/>
+                <Spinner fx:id="spPessoas" prefWidth="80"/>
+            </HBox>
+            <HBox alignment="BASELINE_LEFT">
+                <VBox>
+                    <Label fx:id="lbConsumo" styleClass="fraco"/>
+                    <Label fx:id="lbPorPessoa" styleClass="forte"/>
+                </VBox>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label fx:id="lbTotal" styleClass="total"/>
+            </HBox>
+            <ComboBox fx:id="cbPagamento" promptText="Forma de pagamento" maxWidth="Infinity"/>
+            <HBox spacing="8">
+                <Button text="Cancelar" onAction="#onCancelar" styleClass="danger, button-outlined" minHeight="44"/>
+                <Button fx:id="btFechar" text="Fechar comanda" onAction="#onFechar" styleClass="principal" maxWidth="Infinity" minHeight="44" HBox.hgrow="ALWAYS"/>
+            </HBox>
+        </VBox>
+    </right>
+</BorderPane>
